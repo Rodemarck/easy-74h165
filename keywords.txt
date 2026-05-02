@@ -1,0 +1,23 @@
+#######################################
+# Syntax Coloring Map for Easy74HC165
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+Easy74HC165	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+read	KEYWORD2
+getPin	KEYWORD2
+getByte	KEYWORD2
+getNumPins	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
